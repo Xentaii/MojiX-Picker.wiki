@@ -8,7 +8,7 @@ Use this guide together with:
 
 - [README](Home)
 - [API reference](Api)
-- [Bundle size roadmap](Bundle-Size-Roadmap)
+- [Package Delivery](Guides-Package-Delivery)
 
 ## What changed
 

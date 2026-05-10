@@ -4,9 +4,10 @@
 
 - [API Reference](Api)
 - [Migration Guide](Migration)
+- [Package Delivery](Guides-Package-Delivery)
+- [Custom Layouts](Guides-Custom-Layouts)
+- [Tauri and WebView2](Guides-Tauri-Webview)
 - [Release Notes](Releases-1.0.0-Beta.2)
-- [Headless API Roadmap](Headless-Api-Roadmap)
-- [Bundle Size Roadmap](Bundle-Size-Roadmap)
 
 ## Notes
 

@@ -24,5 +24,5 @@ These exports are the ready-made UI pieces available from the package root.
 
 ## Related Files
 
-- [Picker Props](Api-Categories-Picker-Props)
-- [Headless Primitives](Api-Categories-Headless)
+- [Picker Configuration](Api-Picker-Configuration)
+- [Headless Primitives](Api-Headless-Primitives)

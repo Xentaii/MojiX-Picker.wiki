@@ -116,7 +116,7 @@ await preloadEmojiPicker({ shards: ['smileys', 'people'] });
 
 The picker auto-fetches the remaining categories as the user navigates to
 them. Useful when first-paint payload size matters more than total bytes. See
-[Category Shards](Api-Categories-Localization-And-Data#category-shards-lazy-loading).
+[Category Shards](Api-Data-And-Localization#category-shards-lazy-loading).
 
 ### 8. Off-main-thread preparation
 
@@ -131,21 +131,21 @@ await preloadEmojiPicker({ locale: 'en' });
 Routes search-token generation through an inlined Web Worker and silently
 falls back to the main thread on environments without `Worker`.
 
-## Categories
+## Reference Pages
 
-- [Picker Props](Api-Categories-Picker-Props)
+- [Picker Configuration](Api-Picker-Configuration)
   Covers `EmojiPickerProps` and the shared prop surface used by `MojiX.Root`.
-- [Components](Api-Categories-Components)
+- [Components](Api-Components)
   Covers the ready-made picker and the lower-level UI components.
-- [Headless Primitives](Api-Categories-Headless)
+- [Headless Primitives](Api-Headless-Primitives)
   Covers `MojiX.*` exports and state hooks.
-- [Asset Helpers](Api-Categories-Assets)
+- [Asset Resolution](Api-Asset-Resolution)
   Covers asset-source factories and asset resolution.
-- [Sprite Helpers](Api-Categories-Sprites)
+- [Sprite Sheets](Api-Sprite-Sheets)
   Covers spritesheet builders and URL helpers.
-- [Cache and Storage](Api-Categories-Cache-And-Storage)
+- [Caching and Storage](Api-Caching-And-Storage)
   Covers cache warmup plus recent/skin-tone persistence helpers.
-- [Localization and Data](Api-Categories-Localization-And-Data)
-  Covers locale helpers and unicode emoji data access.
-- [Types](Api-Categories-Types)
+- [Data and Localization](Api-Data-And-Localization)
+  Covers unicode emoji data loading, locale helpers, shards, and search indexes.
+- [TypeScript Types](Api-Typescript-Types)
   Covers all exported TypeScript types.

@@ -1,24 +1,26 @@
 # Documentation
 
 ## Top-level
-- [Bundle Size Roadmap](Bundle-Size-Roadmap)
-- [Bundle Size Roadmap Next](Bundle-Size-Roadmap-Next)
-- [Headless Api Roadmap](Headless-Api-Roadmap)
 - [Home](Home)
-- [Migration](Migration)
+- [Migration Guide for 1.0](Migration)
 
-## Api
-- [Api](Api)
-- [Api Categories Assets](Api-Categories-Assets)
-- [Api Categories Cache And Storage](Api-Categories-Cache-And-Storage)
-- [Api Categories Components](Api-Categories-Components)
-- [Api Categories Headless](Api-Categories-Headless)
-- [Api Categories Localization And Data](Api-Categories-Localization-And-Data)
-- [Api Categories Picker Props](Api-Categories-Picker-Props)
-- [Api Categories Sprites](Api-Categories-Sprites)
-- [Api Categories Types](Api-Categories-Types)
+## Guides
+- [Custom Layouts](Guides-Custom-Layouts)
+- [Package Delivery](Guides-Package-Delivery)
+- [Tauri and WebView2](Guides-Tauri-Webview)
+
+## API
+- [Asset Resolution](Api-Asset-Resolution)
+- [Caching and Storage](Api-Caching-And-Storage)
+- [Components](Api-Components)
+- [Data and Localization](Api-Data-And-Localization)
+- [Headless Primitives](Api-Headless-Primitives)
+- [MojiX API Reference](Api)
+- [Picker Configuration](Api-Picker-Configuration)
+- [Sprite Sheets](Api-Sprite-Sheets)
+- [TypeScript Types](Api-Typescript-Types)
 
 ## Releases
-- [Releases 1.0.0](Releases-1.0.0)
-- [Releases 1.0.0 Beta.1](Releases-1.0.0-Beta.1)
-- [Releases 1.0.0 Beta.2](Releases-1.0.0-Beta.2)
+- [MojiX 1.0.0](Releases-1.0.0)
+- [MojiX 1.0.0-beta.1](Releases-1.0.0-Beta.1)
+- [MojiX 1.0.0-beta.2](Releases-1.0.0-Beta.2)
