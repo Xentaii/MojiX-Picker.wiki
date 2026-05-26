@@ -93,11 +93,16 @@ registerEmojiLocalePack('ru', ruLocale);
 ### 6. Warm before opening
 
 ```tsx
-import { preloadEmojiPicker } from 'mojix-picker';
+import { preloadEmojiPicker, usePreloadMojiX } from 'mojix-picker';
 
 button.addEventListener('pointerenter', () => {
   void preloadEmojiPicker({ locale: 'en' });
 });
+
+function ComposerShell() {
+  usePreloadMojiX({ locale: 'en' });
+  return <button type="button">Emoji</button>;
+}
 ```
 
 `preloadEmojiPicker()` also benefits from the browser prepared-data cache: once
@@ -149,3 +154,7 @@ falls back to the main thread on environments without `Worker`.
   Covers unicode emoji data loading, locale helpers, shards, and search indexes.
 - [TypeScript Types](Api-Typescript-Types)
   Covers all exported TypeScript types.
+- [Performance Recipes](Guides-Performance-Recipes)
+  Covers cold starts, huge custom lists, WebViews, and low-end devices.
+- [Integration Examples](Guides-Integration-Examples)
+  Covers chat composers, page icons, command palettes, and settings modals.

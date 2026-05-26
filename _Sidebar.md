@@ -6,7 +6,9 @@
 
 ## Guides
 - [Custom Layouts](Guides-Custom-Layouts)
+- [Integration Examples](Guides-Integration-Examples)
 - [Package Delivery](Guides-Package-Delivery)
+- [Performance Recipes](Guides-Performance-Recipes)
 - [Tauri and WebView2](Guides-Tauri-Webview)
 
 ## API
