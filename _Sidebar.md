@@ -26,3 +26,4 @@
 - [MojiX 1.0.0](Releases-1.0.0)
 - [MojiX 1.0.0-beta.1](Releases-1.0.0-Beta.1)
 - [MojiX 1.0.0-beta.2](Releases-1.0.0-Beta.2)
+- [MojiX 1.0.0-beta.3](Releases-1.0.0-Beta.3)
